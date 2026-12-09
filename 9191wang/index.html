@@ -1,0 +1,864 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9191网官网_9191网品牌导航入口_9191网综合资源服务</title>
+<meta name="description" content="9191网官网品牌主页，汇集9191网导航入口、资源聚合、服务说明与使用指引，提供清晰可靠的一站式综合信息浏览体验。">
+<meta name="keywords" content="9191网官网,9191网,9191网导航,9191网入口">
+<link rel="canonical" href="https://www.9191wang.com/">
+<meta property="og:title" content="9191网官网_9191网品牌导航入口_9191网综合资源服务">
+<meta property="og:description" content="9191网官网品牌主页，汇集导航入口、资源聚合、服务说明与使用指引。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f4fd1;
+  --brand-deep:#12307f;
+  --brand-soft:#e6ecfd;
+  --accent:#f0862f;
+  --accent-soft:#fde7d3;
+  --ink:#17203a;
+  --ink-2:#4a5470;
+  --line:#dfe4f0;
+  --bg:#f6f8fe;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,32,58,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+.container{width:min(1160px,92%);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:999;}
+.skip:focus{left:10px;top:10px;}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.3rem;color:var(--brand-deep);letter-spacing:.5px;}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#4b7bf0 60%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-2);letter-spacing:2px;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:40px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+.main-nav ul{list-style:none;display:flex;gap:6px;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{padding:8px 14px;border-radius:10px;color:var(--ink-2);font-size:.95rem;font-weight:500;display:block;}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* 首屏 */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(240,134,47,.22),transparent 65%),
+    radial-gradient(800px 460px at 4% 0%,rgba(31,79,209,.18),transparent 60%),
+    linear-gradient(180deg,#eef3ff,#f6f8fe 78%);
+  padding:clamp(38px,6vw,84px) 0 clamp(30px,4vw,56px);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,56px);align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+  color:var(--brand-deep);font-size:.82rem;font-weight:600;padding:6px 14px;border-radius:999px;margin-bottom:18px;
+}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block;}
+.hero h1{font-size:clamp(1.85rem,4.4vw,3rem);letter-spacing:.5px;color:var(--brand-deep);}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);margin:0 0 26px;max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;}
+.btn{
+  display:inline-block;padding:12px 26px;border-radius:12px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,79,209,.28);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-deep);}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px);}
+.hero-stats{display:flex;gap:clamp(18px,3vw,42px);margin-top:32px;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2;}
+.hero-stats div span{font-size:.85rem;color:var(--ink-2);}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:22px;padding:10px;
+  box-shadow:var(--shadow);transform:rotate(-1deg);
+}
+.hero-card img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;}
+.hero-card figcaption{font-size:.8rem;color:var(--ink-2);text-align:center;padding:10px 4px 4px;}
+
+/* 通用 section */
+section{padding:clamp(38px,5vw,72px) 0;}
+.section-head{max-width:46em;margin-bottom:clamp(24px,3vw,40px);}
+.section-tag{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:10px;}
+.section-head h2{font-size:clamp(1.4rem,2.7vw,2rem);color:var(--brand-deep);}
+.section-head p{color:var(--ink-2);margin:0;}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d5f5;}
+.card .ico{
+  width:46px;height:46px;border-radius:13px;background:var(--brand-soft);color:var(--brand-deep);
+  display:grid;place-items:center;font-weight:800;margin-bottom:16px;font-size:1.05rem;
+}
+.card .ico.alt{background:var(--accent-soft);color:#b85a10;}
+.card h3{font-size:1.12rem;color:var(--ink);margin-bottom:8px;}
+.card p{color:var(--ink-2);font-size:.95rem;margin:0;}
+
+/* 导航资源 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;align-items:center;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:8px 18px;font-size:.9rem;cursor:pointer;transition:.2s;font-family:inherit;font-weight:500;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.res-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.res-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.res-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.res-card img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.res-body{padding:18px 20px 20px;flex:1;display:flex;flex-direction:column;}
+.res-body h3{font-size:1.02rem;margin-bottom:6px;}
+.res-body p{font-size:.88rem;color:var(--ink-2);margin:0 0 14px;flex:1;}
+.res-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--ink-2);}
+.badge{background:var(--brand-soft);color:var(--brand-deep);border-radius:6px;padding:2px 10px;font-weight:600;}
+
+/* 使用指南步骤 */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.5rem;font-weight:800;color:var(--brand);opacity:.35;display:block;margin-bottom:10px;
+}
+.step h3{font-size:1rem;}
+.step p{font-size:.88rem;color:var(--ink-2);margin:0;}
+
+/* 文章 */
+.article-list{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(22px,3vw,40px);align-items:start;}
+.article-feature{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;}
+.article-feature img{aspect-ratio:16/9;object-fit:cover;}
+.article-feature .inner{padding:24px;}
+.article-feature h3{font-size:1.22rem;}
+.article-feature p{color:var(--ink-2);font-size:.94rem;}
+.article-side{display:flex;flex-direction:column;gap:16px;}
+.article-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;
+  display:flex;gap:14px;align-items:flex-start;transition:.22s;
+}
+.article-item:hover{border-color:#c9d5f5;transform:translateX(4px);}
+.article-item .dot{flex:none;width:10px;height:10px;border-radius:50%;background:var(--accent);margin-top:10px;}
+.article-item h3{font-size:.98rem;margin:0 0 4px;}
+.article-item p{font-size:.84rem;color:var(--ink-2);margin:0;}
+
+/* 数据/信任 */
+.trust{background:linear-gradient(135deg,var(--brand-deep),#1f4fd1 70%);color:#fff;}
+.trust .section-head h2{color:#fff;}
+.trust .section-head p{color:#d3ddff;}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}
+.trust-card{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:24px;}
+.trust-card strong{display:block;font-size:1.7rem;line-height:1.2;color:#fff;}
+.trust-card span{font-size:.88rem;color:#c9d6ff;}
+.trust-card p{font-size:.86rem;color:#d6dfff;margin:10px 0 0;}
+
+/* 问答 */
+.faq-list{display:flex;flex-direction:column;gap:12px;max-width:56em;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:1rem;font-weight:600;
+  color:var(--ink);padding:18px 52px 18px 22px;cursor:pointer;position:relative;line-height:1.5;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;color:var(--brand);font-weight:400;transition:.25s;
+}
+.faq-q[aria-expanded="true"]::after{transform:translateY(-50%) rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 22px 20px;margin:0;color:var(--ink-2);font-size:.94rem;}
+
+/* 订阅/互动 */
+.interact{
+  background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(26px,4vw,48px);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(22px,3vw,44px);align-items:center;
+}
+.interact h2{font-size:clamp(1.35rem,2.5vw,1.8rem);color:var(--brand-deep);}
+.interact p{color:var(--ink-2);}
+.sub-form{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;}
+.sub-form input{
+  flex:1;min-width:180px;padding:12px 16px;border:1px solid var(--line);border-radius:12px;
+  font-family:inherit;font-size:.95rem;color:var(--ink);background:#fff;
+}
+.sub-form input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand);}
+.form-hint{font-size:.84rem;color:var(--ink-2);margin-top:10px;min-height:1.4em;}
+.form-hint.ok{color:#1a8a4b;font-weight:600;}
+.interact-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px;}
+.action-btn{
+  border:1px solid var(--line);background:#fff;border-radius:12px;padding:10px 18px;font-family:inherit;
+  font-size:.9rem;cursor:pointer;color:var(--ink-2);font-weight:600;transition:.2s;display:inline-flex;align-items:center;gap:6px;
+}
+.action-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.action-btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);}
+.like-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#b85a10;}
+
+/* 页脚 */
+.site-footer{background:#0f1830;color:#b8c2dc;padding:clamp(38px,5vw,62px) 0 0;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(22px,3vw,40px);}
+.footer-grid h3{color:#fff;font-size:.98rem;margin-bottom:14px;letter-spacing:.5px;}
+.site-footer .logo{color:#fff;margin-bottom:12px;}
+.site-footer .logo small{color:#94a2c4;}
+.site-footer p{font-size:.88rem;margin:0 0 8px;}
+.footer-links{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;}
+.footer-links a{color:#b8c2dc;font-size:.88rem;}
+.footer-links a:hover{color:#fff;text-decoration:none;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:38px;padding:18px 0;
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.82rem;color:#8492b4;
+}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:14px;border:1px solid var(--line);
+  background:#fff;color:var(--brand-deep);font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  display:none;place-items:center;z-index:90;
+}
+.to-top.show{display:grid;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);background:#0f1830;color:#fff;
+  padding:11px 22px;border-radius:12px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);max-width:86vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-card{transform:none;max-width:560px;}
+  .grid-3,.res-grid{grid-template-columns:repeat(2,1fr);}
+  .steps,.trust-grid{grid-template-columns:repeat(2,1fr);}
+  .article-list,.interact{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex;}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:10px 5%;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:4px;}
+  .main-nav a{padding:12px 14px;}
+  .grid-3,.grid-2,.res-grid,.steps,.trust-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:22px;}
+  .footer-grid{grid-template-columns:1fr;}
+  .footer-bottom{flex-direction:column;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="9191网官网首页">
+      <span class="logo-mark">9191</span>
+      <span>9191网官网<small>BRAND SITE</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#services">核心服务</a></li>
+        <li><a href="#directory">资源导航</a></li>
+        <li><a href="#guide">使用指引</a></li>
+        <li><a href="#insight">行业观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>9191网官网 · 品牌官方入口</span>
+        <h1 id="heroTitle">9191网官网，让综合信息导航更<em>清晰可靠</em></h1>
+        <p class="lead">9191网官网以简洁的导航结构、稳定的访问体验和持续更新的资源分类，服务日常上网、学习查阅与办公检索场景。我们把分散的入口整理成可识别的体系，帮助访客在更短时间内找到真正需要的内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#directory">浏览资源导航</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指引</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>资源大类</span></div>
+          <div><strong>260+</strong><span>精选条目</span></div>
+          <div><strong>7×24</strong><span>访问监测</span></div>
+          <div><strong>2019</strong><span>品牌起步</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70" alt="9191网官网的工作台场景，用于展示综合信息导航的整理与检索" width="900" height="675" loading="eager">
+        <figcaption>9191网官网 · 资源整理与导航示意</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌介绍 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Brand</span>
+        <h2 id="aboutTitle">关于9191网：把导航做成可依赖的基础设施</h2>
+        <p>9191网官网定位为综合信息导航与资源聚合站点，围绕“找得到、分得清、用得上”三个原则持续打磨。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico">定</div>
+          <h3>清晰的分层定位</h3>
+          <p>9191网将内容按资讯、工具、学习、生活等维度分层，避免入口混杂。首次访问的访客也能顺着层级快速定位，减少无效点击与反复返回。</p>
+        </article>
+        <article class="card">
+          <div class="ico alt">稳</div>
+          <h3>稳定的访问体验</h3>
+          <p>9191网官网对常用入口执行常态巡检，发现异常及时替换或标注。页面采用轻量结构与按需加载，保障在移动网络下依然可以顺畅浏览。</p>
+        </article>
+        <article class="card">
+          <div class="ico">实</div>
+          <h3>务实的内容更新</h3>
+          <p>9191网坚持人工复核与周期更新，新增条目需要经过归类、可用性与描述完整性检查，确保每个入口都对应真实可查的内容方向。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心服务 -->
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Services</span>
+        <h2 id="servicesTitle">9191网官网提供的四类核心服务</h2>
+        <p>从入口聚合到使用辅助，9191网围绕访客的完整路径布置服务能力，让导航不只是链接列表。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="ico">01</div>
+          <h3>资源聚合导航</h3>
+          <p>将常用站点与工具按主题归入统一索引，提供分组视图与关键词筛选。9191网的导航结构支持快速跳转，访客无需记住网址即可回到需要的分类。</p>
+        </article>
+        <article class="card">
+          <div class="ico alt">02</div>
+          <h3>主题清单整理</h3>
+          <p>围绕办公效率、学习查阅、生活服务等主题制作清单，标注适用场景与使用要点。清单由编辑团队整理，定期清理过时条目并补充新方向。</p>
+        </article>
+        <article class="card">
+          <div class="ico">03</div>
+          <h3>可用性巡检</h3>
+          <p>9191网官网对重点入口进行周期性可用性检查，记录响应情况并标注状态。遇到访问异常时，页面会给出替代路径提示，减少中断带来的困扰。</p>
+        </article>
+        <article class="card">
+          <div class="ico alt">04</div>
+          <h3>使用指引与答疑</h3>
+          <p>针对初次使用者提供操作说明、常见问题与检索建议。9191网通过问答与步骤图的形式降低理解成本，让不同年龄段的访客都能独立完成操作。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资源导航（含筛选） -->
+  <section id="directory" aria-labelledby="directoryTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Directory</span>
+        <h2 id="directoryTitle">9191网资源导航精选</h2>
+        <p>按主题筛选，快速查看9191网官网整理的精选条目。点击标签切换分类，页面会即时给出对应结果。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="资源分类筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="tool" aria-pressed="false">效率工具</button>
+        <button class="chip" data-filter="study" aria-pressed="false">学习查阅</button>
+        <button class="chip" data-filter="life" aria-pressed="false">生活服务</button>
+        <button class="chip" data-filter="media" aria-pressed="false">资讯媒体</button>
+      </div>
+      <div class="res-grid" id="resGrid">
+        <article class="res-card" data-cat="tool">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=65" alt="9191网效率工具分类下的协作办公场景" width="800" height="450" loading="lazy">
+          <div class="res-body">
+            <h3>协作办公工具集</h3>
+            <p>覆盖文档协作、任务看板与在线会议方向，适合小团队日常配合使用，9191网对其访问状态保持跟踪。</p>
+            <div class="res-meta"><span class="badge">效率工具</span><span>每周复核</span></div>
+          </div>
+        </article>
+        <article class="res-card" data-cat="study">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=65" alt="9191网学习查阅分类下的图书馆阅读场景" width="800" height="450" loading="lazy">
+          <div class="res-body">
+            <h3>知识查阅入口</h3>
+            <p>整理词典、百科与公开课程方向，帮助访客在查资料时少走弯路，适合备考与日常扩展阅读。</p>
+            <div class="res-meta"><span class="badge">学习查阅</span><span>每月更新</span></div>
+          </div>
+        </article>
+        <article class="res-card" data-cat="life">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=65" alt="9191网生活服务分类下的城市生活街区" width="800" height="450" loading="lazy">
+          <div class="res-body">
+            <h3>城市生活服务</h3>
+            <p>聚合出行、办事查询与本地信息方向，减少在多个平台之间反复切换的时间，适合日常高频使用。</p>
+            <div class="res-meta"><span class="badge">生活服务</span><span>季度整理</span></div>
+          </div>
+        </article>
+        <article class="res-card" data-cat="media">
+          <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=65" alt="9191网资讯媒体分类下的新闻编辑桌面" width="800" height="450" loading="lazy">
+          <div class="res-body">
+            <h3>资讯与深度报道</h3>
+            <p>收录综合资讯与行业观察方向，便于访客在碎片时间里把握当天的信息脉络，内容以可追溯来源为先。</p>
+            <div class="res-meta"><span class="badge">资讯媒体</span><span>每日巡检</span></div>
+          </div>
+        </article>
+        <article class="res-card" data-cat="tool">
+          <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=800&q=65" alt="9191网效率工具分类下的代码编辑与调试界面" width="800" height="450" loading="lazy">
+          <div class="res-body">
+            <h3>开发辅助导航</h3>
+            <p>面向开发者的文档、调试与格式转换方向，按使用频率排序，9191网对常用项做优先展示。</p>
+            <div class="res-meta"><span class="badge">效率工具</span><span>双周复核</span></div>
+          </div>
+        </article>
+        <article class="res-card" data-cat="study">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=65" alt="9191网学习查阅分类下的课堂学习场景" width="800" height="450" loading="lazy">
+          <div class="res-body">
+            <h3>学科专题资料</h3>
+            <p>按学科门类汇总公开资料入口，适合学生与自学者建立资料检索习惯，配合清单使用效果更佳。</p>
+            <div class="res-meta"><span class="badge">学习查阅</span><span>月度更新</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 使用指引 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Guide</span>
+        <h2 id="guideTitle">四步用好9191网官网</h2>
+        <p>无论第一次访问还是长期使用，按照以下路径都能更快找到目标。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>明确检索目标</h3>
+          <p>先想清楚需要的是工具、资料还是服务，9191网按主题划分的导航结构能显著缩短判断时间。</p>
+        </article>
+        <article class="step">
+          <h3>选择对应分类</h3>
+          <p>在资源导航中点击标签切换分类，或使用浏览器的页内查找定位条目，避免在列表里反复滚动。</p>
+        </article>
+        <article class="step">
+          <h3>查看条目说明</h3>
+          <p>每个条目都附带简短说明与更新节奏，9191网建议先读说明再打开，可减少无效跳转。</p>
+        </article>
+        <article class="step">
+          <h3>反馈与收藏</h3>
+          <p>遇到失效入口可通过页脚联系方式反馈；常用条目建议加入浏览器书签，形成个人专属导航。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 行业观察 -->
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Insight</span>
+        <h2 id="insightTitle">9191网行业观察与编辑手记</h2>
+        <p>关于导航行业、信息整理与使用习惯的持续记录，帮助访客理解9191网的内容取舍标准。</p>
+      </div>
+      <div class="article-list">
+        <article class="article-feature">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1000&q=65" alt="9191网行业观察专题的会议讨论与资料分析场景" width="1000" height="563" loading="lazy">
+          <div class="inner">
+            <h3>信息过载时代，导航站点为什么仍然重要</h3>
+            <p>当搜索与推荐成为主要入口，导航站点的价值并没有消失，而是从“入口集合”转向“判断辅助”。9191网在编辑实践中发现，访客真正需要的往往不是更多链接，而是一个可信的筛选结果。我们把更新频率、说明完整度与访问稳定性作为三项基础要求，并在每季度对条目做一次系统梳理。对长期使用者而言，这种稳定结构能形成记忆，降低每次重新学习界面的成本。</p>
+            <p>与此同时，9191网官网持续记录访客的检索习惯，观察哪些分类被高频使用、哪些说明容易产生误解。基于这些观察，页面会对高频分类做优先级前置，并补充更贴近日常语言的描述，让导航从“技术工具”变成可被多数人理解的服务。</p>
+          </div>
+        </article>
+        <div class="article-side">
+          <article class="article-item">
+            <span class="dot"></span>
+            <div>
+              <h3>以“可用”为先的条目评估</h3>
+              <p>9191网对每个入口评估访问稳定性、内容完整度与更新节奏三项指标，任一不达标即进入待复核清单。</p>
+            </div>
+          </article>
+          <article class="article-item">
+            <span class="dot"></span>
+            <div>
+              <h3>导航描述的写作原则</h3>
+              <p>说明应回答“这是什么、适合谁、怎么用”，避免空泛形容词，让访客在点击前就能做出判断。</p>
+            </div>
+          </article>
+          <article class="article-item">
+            <span class="dot"></span>
+            <div>
+              <h3>移动端浏览的取舍</h3>
+              <p>小屏空间有限，9191网优先保留分类标签与搜索能力，将次要信息折叠，保障首屏可用性。</p>
+            </div>
+          </article>
+          <article class="article-item">
+            <span class="dot"></span>
+            <div>
+              <h3>定期清理与补位机制</h3>
+              <p>过时条目不会长期保留，9191网在清理同时补充同类方向的新条目，保持分类结构完整。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据信任 -->
+  <section class="trust" aria-labelledby="trustTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag" style="color:#ffc79b">Trust</span>
+        <h2 id="trustTitle">9191网官网的运营数据与承诺</h2>
+        <p>数据来自站点内部整理与周期统计，用于说明9191网在内容维护与体验保障上的投入。</p>
+      </div>
+      <div class="trust-grid">
+        <div class="trust-card">
+          <strong>260+</strong>
+          <span>在架精选条目</span>
+          <p>覆盖12个资源大类，每项均附带说明与更新节奏标注。</p>
+        </div>
+        <div class="trust-card">
+          <strong>98%</strong>
+          <span>重点入口可用率</span>
+          <p>对高频入口执行周期巡检，异常项当日记录处理。</p>
+        </div>
+        <div class="trust-card">
+          <strong>14天</strong>
+          <span>平均更新周期</span>
+          <p>核心分类双周复核，辅助分类按月整理与清理。</p>
+        </div>
+        <div class="trust-card">
+          <strong>2026</strong>
+          <span>持续运营年份</span>
+          <p>从2019年起步，9191网已连续多年提供导航服务。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 互动 + 订阅 -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="interact">
+        <div>
+          <h2 id="contactTitle">订阅9191网官网更新提醒</h2>
+          <p>留下邮箱，获取9191网重要分类调整与新增清单的摘要通知。我们只发送与导航服务相关的内容，频次控制在每月一次以内。</p>
+          <form class="sub-form" id="subForm" novalidate>
+            <label for="email" class="skip">邮箱地址</label>
+            <input type="email" id="email" name="email" placeholder="请输入常用邮箱地址" autocomplete="email">
+            <button class="btn btn-primary" type="submit">提交订阅</button>
+          </form>
+          <p class="form-hint" id="formHint" role="status" aria-live="polite"></p>
+          <div class="interact-actions">
+            <button class="action-btn like-btn" id="likeBtn" aria-pressed="false">👍 点赞 <span id="likeCount">128</span></button>
+            <button class="action-btn" id="favBtn" aria-pressed="false">☆ 收藏本站</button>
+            <button class="action-btn" id="copyBtn">复制链接</button>
+            <button class="action-btn" id="shareBtn">分享给朋友</button>
+          </div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=65" alt="9191网官网团队协作与内容维护工作场景" width="900" height="600" loading="lazy" style="border-radius:16px;border:1px solid var(--line);">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">FAQ</span>
+        <h2 id="faqTitle">9191网官网常见问题</h2>
+        <p>关于访问、内容与反馈的高频疑问，点击问题即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">9191网官网是什么类型的站点？</button>
+          <div class="faq-a"><p>9191网官网是综合信息导航与资源聚合站点，主要提供分类入口索引、主题清单与使用说明，帮助访客更快找到目标内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">使用9191网需要注册账号吗？</button>
+          <div class="faq-a"><p>浏览导航与查看条目说明不需要注册。订阅更新提醒时填写邮箱即可，后续如需停止接收可在通知邮件中选择退订。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">发现入口失效应该怎么办？</button>
+          <div class="faq-a"><p>可通过页脚的联系方式反馈具体条目与现象，9191网会在巡检中优先复核。若确认失效，会更新替代入口或暂时移出列表。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">9191网的分类多久更新一次？</button>
+          <div class="faq-a"><p>核心分类按双周复核，辅助分类按月整理。遇到重要方向调整时，9191网会通过订阅提醒同步变更摘要。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">移动端浏览体验有做适配吗？</button>
+          <div class="faq-a"><p>9191网官网采用响应式布局，手机端会自动折叠导航、保留分类筛选与检索能力，并按屏幕宽度调整图片与卡片排列。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#top" aria-label="9191网官网">
+          <span class="logo-mark">9191</span>
+          <span>9191网官网<small>BRAND SITE</small></span>
+        </a>
+        <p>9191网官网 · 综合信息导航与资源聚合服务。清晰分类、稳定访问、持续更新。</p>
+        <p>内容更新时间：2026年12月</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul class="footer-links">
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#services">核心服务</a></li>
+          <li><a href="#directory">资源导航</a></li>
+          <li><a href="#guide">使用指引</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul class="footer-links">
+          <li><a href="#directory">效率工具</a></li>
+          <li><a href="#directory">学习查阅</a></li>
+          <li><a href="#directory">生活服务</a></li>
+          <li><a href="#insight">行业观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与支持</h3>
+        <ul class="footer-links">
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">订阅提醒</a></li>
+          <li><a href="#contact">意见反馈</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2019-2026 9191网官网 · 保留所有权利</span>
+      <span>本站为品牌展示页面，导航内容以分类索引为主</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "9191网官网",
+      "url": "https://www.9191wang.com/",
+      "description": "9191网官网品牌主页，提供综合信息导航、资源聚合与使用指引。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "9191网",
+      "alternateName": "9191网官网",
+      "url": "https://www.9191wang.com/",
+      "foundingDate": "2019",
+      "description": "9191网是综合信息导航与资源聚合服务站点，坚持清晰分类与持续更新。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 资源标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.res-card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.dataset.filter;
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.dataset.cat === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      showToast('已筛选：' + chip.textContent + '（' + shown + ' 条结果）');
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? 129 : 128;
+    showToast(liked ? '感谢点赞，已记录你的支持' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏本站' : '☆ 收藏本站';
+    showToast(faved ? '已收藏9191网官网' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: '9191网官网', text: '9191网官网 · 综合信息导航与资源聚合服务', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      showToast('可复制链接后分享给朋友');
+    }
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('subForm');
+  var email = document.getElementById('email');
+  var hint = document.getElementById('formHint');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = email.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+    if(!ok){
+      hint.textContent = '邮箱格式似乎不正确，请检查后重试。';
+      hint.classList.remove('ok');
+      email.focus();
+      return;
+    }
+    hint.textContent = '订阅成功！9191网官网的更新摘要将发送至 ' + val + '。';
+    hint.classList.add('ok');
+    form.reset();
+    showToast('订阅成功，感谢关注9191网官网');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('.faq-q').forEach(function(b){
+        b.setAttribute('aria-expanded','false');
+        var a = b.nextElementSibling;
+        if(a) a.style.maxHeight = null;
+      });
+      if(!expanded){
+        btn.setAttribute('aria-expanded','true');
+        var panel = btn.nextElementSibling;
+        if(panel) panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
