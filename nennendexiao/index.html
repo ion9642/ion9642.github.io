@@ -1,0 +1,908 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>嫰嫰的小馒头_手工小馒头品牌_软糯小馒头美食</title>
+<meta name="description" content="嫰嫰的小馒头品牌官网，专注软糯手工小馒头与馒头点心，分享嫩馒头做法、新鲜食材与门店故事，带来温暖治愈的日常味道。">
+<meta name="keywords" content="嫰嫰的小馒头,手工小馒头,软糯小馒头,馒头点心">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.nennenmantou.com/">
+<meta property="og:title" content="嫰嫰的小馒头_手工小馒头品牌_软糯小馒头美食">
+<meta property="og:description" content="嫰嫰的小馒头品牌官网，专注软糯手工小馒头与馒头点心，分享嫩馒头做法与温暖日常。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "嫰嫰的小馒头",
+  "url": "https://www.nennenmantou.com/",
+  "description": "嫰嫰的小馒头是专注软糯手工小馒头与馒头点心的中式面点品牌。",
+  "slogan": "蒸一笼软糯，暖一日三餐",
+  "foundingDate": "2016",
+  "areaServed": "中国",
+  "sameAs": ["https://www.nennenmantou.com/about"]
+}
+</script>
+<style>
+:root{
+  --brand:#c9532e;
+  --brand-deep:#9d3a1c;
+  --brand-soft:#f7e3d6;
+  --accent:#3f7a63;
+  --accent-soft:#e2efe8;
+  --ink:#2d2b28;
+  --ink-2:#5b5751;
+  --ink-3:#8a857d;
+  --line:#e6e0d8;
+  --bg:#fdfaf6;
+  --bg-2:#f4ede3;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(70,52,36,.08);
+  --shadow-hover:0 18px 40px rgba(70,52,36,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.2px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(var(--maxw),92vw);margin-inline:auto}
+section{scroll-margin-top:78px}
+
+/* ---------- 顶部公告 ---------- */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand));
+  color:#fff;font-size:.82rem;letter-spacing:.02em;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;flex-wrap:wrap}
+.topbar span{opacity:.92}
+
+/* ---------- 导航 ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(253,250,246,.92);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.03em;color:var(--brand-deep)}
+.logo .dot{
+  width:34px;height:34px;border-radius:50% 50% 46% 54%/54% 50% 50% 46%;
+  background:radial-gradient(circle at 34% 30%,#fff3e8,var(--brand) 72%);
+  box-shadow:inset -3px -4px 8px rgba(120,50,20,.35);
+  flex:none;
+}
+.nav-links{display:flex;gap:1.4rem;align-items:center;font-size:.95rem;color:var(--ink-2)}
+.nav-links a{position:relative;padding:.3rem 0;transition:color .25s}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--brand);
+  transition:width .28s ease;
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand-deep)}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%}
+.nav-cta{
+  background:var(--brand);color:#fff;padding:.5rem 1.15rem;border-radius:999px;font-size:.9rem;
+  font-weight:600;transition:transform .2s,background .2s,box-shadow .2s;box-shadow:0 6px 16px rgba(201,83,46,.28);
+}
+.nav-cta:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.burger{display:none;width:44px;height:44px;border-radius:12px;align-items:center;justify-content:center;border:1px solid var(--line);background:#fff}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);position:relative;transition:.25s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);transition:.25s}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{top:0;transform:rotate(45deg);background:var(--brand-deep)}
+.burger[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg);background:var(--brand-deep)}
+
+/* ---------- Hero ---------- */
+.hero{padding:clamp(2rem,5vw,4.5rem) 0 clamp(2rem,4vw,3.5rem);position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:auto -10% 40% auto;width:46vw;height:46vw;max-width:560px;max-height:560px;
+  background:radial-gradient(circle at 40% 40%,var(--brand-soft),transparent 68%);border-radius:50%;
+  z-index:-1;filter:blur(6px);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;background:var(--brand-soft);color:var(--brand-deep);
+  padding:.32rem .9rem;border-radius:999px;font-size:.82rem;font-weight:600;letter-spacing:.04em;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.4vw,3.1rem);line-height:1.28;letter-spacing:.01em;margin:1rem 0 .9rem;font-weight:800;
+}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.28em;background:var(--brand-soft);z-index:-1;border-radius:4px}
+.hero p.lead{color:var(--ink-2);max-width:38em;font-size:1.02rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;border:1.5px solid transparent;font-size:.95rem;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(201,83,46,.26)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:0 14px 28px rgba(201,83,46,.32)}
+.btn-ghost{border-color:var(--line);color:var(--ink);background:#fff}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.4rem);margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.45rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:var(--ink-3);letter-spacing:.04em}
+.hero-visual{position:relative}
+.hero-visual .frame{
+  border-radius:26px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;aspect-ratio:4/3.3;
+}
+.hero-visual .frame img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.hero-visual:hover .frame img{transform:scale(1.05)}
+.badge-float{
+  position:absolute;left:-.6rem;bottom:1.4rem;background:#fff;border-radius:14px;padding:.7rem 1rem;
+  box-shadow:var(--shadow);display:flex;align-items:center;gap:.6rem;font-size:.84rem;color:var(--ink-2);
+  animation:floaty 5s ease-in-out infinite;
+}
+.badge-float b{color:var(--brand-deep);font-size:1rem}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+
+/* ---------- 通用 section 头 ---------- */
+.sec{padding:clamp(2.6rem,5.5vw,4.6rem) 0}
+.sec-head{max-width:44rem;margin-bottom:clamp(1.6rem,3vw,2.6rem)}
+.sec-head .tag{color:var(--accent);font-weight:700;letter-spacing:.16em;font-size:.78rem;text-transform:uppercase}
+.sec-head h2{
+  font-size:clamp(1.4rem,2.9vw,2.1rem);margin:.45rem 0 .7rem;line-height:1.35;font-weight:800;letter-spacing:.01em;
+}
+.sec-head p{color:var(--ink-2);font-size:.98rem}
+.bg-soft{background:var(--bg-2)}
+.bg-accent{background:linear-gradient(160deg,#f2f7f4,#e8f1ec)}
+
+/* ---------- 品牌故事 ---------- */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center}
+.story-grid .pic{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);position:relative}
+.story-grid .pic img{width:100%;aspect-ratio:5/4;object-fit:cover;transition:transform .7s}
+.story-grid .pic:hover img{transform:scale(1.04)}
+.story-grid .pic .label{
+  position:absolute;top:1rem;left:1rem;background:rgba(255,255,255,.94);color:var(--brand-deep);
+  font-size:.78rem;font-weight:700;padding:.3rem .75rem;border-radius:999px;letter-spacing:.05em;
+}
+.story-text h2{font-size:clamp(1.35rem,2.6vw,1.95rem);margin-bottom:.9rem;line-height:1.4}
+.story-text p{color:var(--ink-2);margin-bottom:.9rem}
+.story-chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.1rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.34rem .9rem;font-size:.83rem;
+  color:var(--ink-2);transition:.22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px);box-shadow:0 6px 14px rgba(70,52,36,.08)}
+
+/* ---------- 产品卡片 ---------- */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.4vw,1.7rem)}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s;border:1px solid var(--line);
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.card .thumb{aspect-ratio:4/3;overflow:hidden;position:relative}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .tagpill{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(255,255,255,.94);border-radius:999px;
+  padding:.22rem .7rem;font-size:.75rem;font-weight:600;color:var(--accent);letter-spacing:.04em;
+}
+.card .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card h3{font-size:1.08rem;font-weight:700}
+.card p{color:var(--ink-2);font-size:.9rem;flex:1}
+.card .meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.3rem;font-size:.82rem;color:var(--ink-3)}
+.actions{display:flex;gap:.45rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.28rem;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .68rem;font-size:.8rem;color:var(--ink-2);background:#fff;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:#fffaf6}
+.icon-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn.active.save{background:var(--accent);border-color:var(--accent)}
+.icon-btn .num{font-variant-numeric:tabular-nums}
+
+/* ---------- 筛选 ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.8rem;align-items:center}
+.filter-bar .fbtn{
+  padding:.46rem 1.05rem;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.87rem;
+  color:var(--ink-2);transition:.2s;font-weight:500;
+}
+.filter-bar .fbtn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.filter-bar .fbtn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;box-shadow:0 6px 16px rgba(201,83,46,.24)}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .5rem .32rem 1rem;transition:.2s}
+.search-box:focus-within{border-color:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+.search-box input{border:none;outline:none;background:transparent;font-size:.88rem;width:clamp(120px,20vw,190px);color:var(--ink)}
+.search-box input::placeholder{color:var(--ink-3)}
+.search-box .go{background:var(--accent);color:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.8rem}
+.empty-tip{display:none;color:var(--ink-3);font-size:.92rem;padding:1.4rem 0}
+
+/* ---------- 数据/信任 ---------- */
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(1rem,2.4vw,1.6rem)}
+.trust .item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.2rem;
+  transition:.3s;box-shadow:0 4px 14px rgba(70,52,36,.04);
+}
+.trust .item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.trust .item strong{display:block;font-size:1.6rem;color:var(--brand);line-height:1.2;font-variant-numeric:tabular-nums}
+.trust .item span{font-size:.86rem;color:var(--ink-2)}
+.trust .item p{font-size:.82rem;color:var(--ink-3);margin-top:.35rem}
+
+/* ---------- 文章/资讯 ---------- */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.4vw,1.7rem)}
+.news{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.3rem 1.3rem 1.2rem;
+  display:flex;flex-direction:column;gap:.6rem;transition:.3s;box-shadow:0 4px 14px rgba(70,52,36,.04);
+}
+.news:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#ecd9cb}
+.news .date{font-size:.76rem;letter-spacing:.1em;color:var(--accent);font-weight:700}
+.news h3{font-size:1.02rem;line-height:1.5;font-weight:700}
+.news p{font-size:.86rem;color:var(--ink-2);flex:1}
+.news .more{font-size:.82rem;color:var(--brand-deep);font-weight:600;display:inline-flex;align-items:center;gap:.3rem;transition:gap .2s}
+.news:hover .more{gap:.55rem}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:56rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.15rem;margin-bottom:.7rem;
+  transition:.25s;overflow:hidden;
+}
+.faq details[open]{border-color:#e0cbbd;box-shadow:var(--shadow)}
+.faq summary{
+  list-style:none;cursor:pointer;padding:.9rem 1.8rem .9rem 0;font-weight:600;position:relative;font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:0;top:.85rem;font-size:1.25rem;color:var(--brand);font-weight:400;
+  transition:transform .25s;
+}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--ink-2);font-size:.92rem;padding-bottom:1rem}
+
+/* ---------- CTA 订阅 ---------- */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 62%,#e07a4e);
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,4.5vw,3rem);position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;right:-60px;bottom:-80px;width:260px;height:260px;border-radius:50%;
+  background:rgba(255,255,255,.1);
+}
+.cta-inner{display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;position:relative;z-index:1}
+.cta-band h2{font-size:clamp(1.3rem,2.8vw,1.9rem);margin-bottom:.6rem;line-height:1.4}
+.cta-band p{opacity:.92;font-size:.95rem;max-width:32em}
+.sub-form{display:flex;gap:.5rem;background:#fff;border-radius:999px;padding:.35rem .35rem .35rem 1.1rem;box-shadow:0 10px 30px rgba(0,0,0,.16)}
+.sub-form input{flex:1;border:none;outline:none;background:transparent;font-size:.9rem;color:var(--ink);min-width:0}
+.sub-form button{background:var(--accent);color:#fff;border-radius:999px;padding:.55rem 1.2rem;font-weight:600;font-size:.87rem;white-space:nowrap;transition:.2s}
+.sub-form button:hover{background:#346152}
+.sub-msg{font-size:.82rem;color:#fff;margin-top:.6rem;min-height:1.2em;opacity:.95}
+
+/* ---------- 页脚 ---------- */
+footer.site{background:#241f1b;color:#cfc7bd;padding:clamp(2.2rem,4.5vw,3.4rem) 0 1.4rem;margin-top:clamp(2rem,4vw,3.5rem)}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.1fr;gap:clamp(1.4rem,3vw,2.4rem)}
+footer.site h3{color:#fff;font-size:.95rem;margin-bottom:.9rem;letter-spacing:.06em}
+footer.site p,footer.site li{font-size:.86rem;line-height:2;color:#b7aea4}
+footer.site a:hover{color:#f0b394}
+.foot-logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;font-size:1.1rem;margin-bottom:.8rem}
+.foot-logo .dot{width:28px;height:28px;border-radius:50% 50% 46% 54%/54% 50% 50% 46%;background:radial-gradient(circle at 34% 30%,#fff3e8,var(--brand) 72%)}
+.copyright{border-top:1px solid #3a322b;margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#948b81}
+
+/* ---------- 回到顶部 & 提示 ---------- */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;background:var(--brand);
+  color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px rgba(201,83,46,.34);opacity:0;pointer-events:none;
+  transition:.3s;z-index:60;font-size:1.1rem;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#241f1b;color:#fff;
+  padding:.65rem 1.3rem;border-radius:999px;font-size:.85rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{max-width:560px}
+  .cards,.news-grid{grid-template-columns:repeat(2,1fr)}
+  .trust{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta-inner{grid-template-columns:1fr}
+  .story-grid{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;
+    gap:0;padding:.4rem 0 1rem;border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(70,52,36,.1);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.85rem 6vw;border-bottom:1px solid #f4efe8}
+  .nav-links a::after{display:none}
+  .burger{display:flex}
+  .nav-cta{display:none}
+  header.site .nav{position:relative}
+  .cards,.news-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .topbar .wrap{justify-content:center;text-align:center;font-size:.76rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>每日清晨五点现蒸 · 当日配送 · 只为一口软糯</span>
+    <span>品牌直营门店 12 家 · 全国冷链可达</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="嫰嫰的小馒头 首页">
+      <span class="dot" aria-hidden="true"></span>
+      嫰嫰的小馒头
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#products">小馒头系列</a></li>
+        <li><a href="#craft">制作工艺</a></li>
+        <li><a href="#journal">馒头手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <a href="#subscribe" class="nav-cta">订阅新品尝鲜</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span aria-hidden="true"></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">中式面点 · 软糯小馒头</span>
+        <h1>嫰嫰的小馒头，<br><em>蒸出三餐的温柔</em></h1>
+        <p class="lead">我们相信，一笼好的小馒头不必复杂。选用当年新麦磨制的低筋面粉，配以自然发酵的老面引子，慢揉、慢醒、慢蒸，让每一颗嫰嫰的小馒头都保留柔韧的呼吸感。从早餐桌到深夜的一盏灯，软糯小馒头始终是那个最安心的陪伴。</p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary">浏览小馒头系列</a>
+          <a href="#craft" class="btn btn-ghost">看看怎么做</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>9 年</strong><span>专注手工馒头</span></div>
+          <div><strong>12 家</strong><span>直营现蒸门店</span></div>
+          <div><strong>36 万+</strong><span>笼软糯小馒头</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80" alt="刚出笼的嫰嫰的小馒头整齐摆放，冒着热气" width="900" height="740" loading="eager">
+        </div>
+        <div class="badge-float"><b>5:00</b> 每日现蒸第一笼</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section class="sec bg-soft" id="story">
+    <div class="wrap story-grid">
+      <div class="pic">
+        <span class="label">老面引子 · 自然发酵</span>
+        <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&w=900&q=80" alt="面点师在案板上揉制软糯小馒头面团" width="900" height="720" loading="lazy">
+      </div>
+      <div class="story-text">
+        <span class="sec-head tag" style="color:var(--accent);font-weight:700;letter-spacing:.16em;font-size:.78rem;">BRAND STORY</span>
+        <h2 style="margin-top:.45rem">从一间小厨房出发的软糯坚持</h2>
+        <p>2016 年冬天，嫰嫰的小馒头在一条老巷里支起了第一口蒸锅。最初只有两种口味：原味与红糖。创始人把外婆留下的老面引子养在陶罐里，每天添面、添水，像照顾一位老朋友。那份略带酸香、越嚼越甜的滋味，后来成了品牌的底色。</p>
+        <p>九年过去，我们依然坚持三件事：不用速发粉，让面团在温度里自然长大；不用预拌粉，面粉只选当季新麦；不隔夜复蒸，每一颗软糯小馒头都在当日清晨完成最后一次蒸制。门店的蒸汽按时升起，也按时散去，成为许多街坊熟悉的日常。</p>
+        <p>如今，嫰嫰的小馒头已从巷口走到更多城市的早餐桌与下午茶盘里。馒头点心不再只是充饥的主食，也可以是午后配茶的轻盈一口。我们把这份朴素的手艺认真地做下去，让软糯小馒头成为更多家庭的温暖记忆。</p>
+        <div class="story-chips">
+          <span class="chip">老面自然发酵</span>
+          <span class="chip">当季新麦</span>
+          <span class="chip">当日现蒸</span>
+          <span class="chip">零香精色素</span>
+          <span class="chip">手工揉制</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产品系列 -->
+  <section class="sec" id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Our Buns</span>
+        <h2>小馒头系列：每一款都有它的软糯理由</h2>
+        <p>从原味到南瓜、从红糖到紫薯，我们围绕「嫰嫰的小馒头」这一件事持续打磨。点击下方的标签可以筛选你感兴趣的口味，也可以直接搜索。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按口味筛选小馒头">
+        <button class="fbtn" data-filter="all" aria-pressed="true">全部</button>
+        <button class="fbtn" data-filter="classic" aria-pressed="false">经典原味</button>
+        <button class="fbtn" data-filter="sweet" aria-pressed="false">自然甜味</button>
+        <button class="fbtn" data-filter="grain" aria-pressed="false">五谷杂粮</button>
+        <div class="search-box">
+          <input type="search" id="bunSearch" placeholder="搜索口味或关键词" aria-label="搜索小馒头口味">
+          <button class="go" id="bunSearchBtn" type="button">搜索</button>
+        </div>
+      </div>
+
+      <div class="cards" id="bunCards">
+        <article class="card" data-cat="classic" data-key="原味 软糯 经典 小馒头">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1587241321921-91a834d6d191?auto=format&fit=crop&w=700&q=80" alt="原味嫰嫰的小馒头，表皮细腻，掰开柔软" width="700" height="525" loading="lazy">
+            <span class="tagpill">招牌</span>
+          </div>
+          <div class="body">
+            <h3>经典原味小馒头</h3>
+            <p>只有面粉、水与老面引子的纯粹组合，麦香干净，掰开有细密气孔，是最能体现软糯小馒头本味的一款。</p>
+            <div class="meta">
+              <span>净含量 240g / 12 颗</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-label="点赞经典原味小馒头"><span aria-hidden="true">♥</span> <span class="num">268</span></button>
+                <button class="icon-btn save" type="button" aria-label="收藏经典原味小馒头" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sweet" data-key="红糖 小馒头 甜味">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1598373182133-52452f7691ef?auto=format&fit=crop&w=700&q=80" alt="红糖口味的软糯小馒头，色泽温润" width="700" height="525" loading="lazy">
+            <span class="tagpill">人气</span>
+          </div>
+          <div class="body">
+            <h3>古法红糖小馒头</h3>
+            <p>选用云南手工红糖熬汁和面，甜味柔和不齁，蒸后色泽温润，配一杯清茶刚刚好，是秋冬很受欢迎的一款馒头点心。</p>
+            <div class="meta">
+              <span>净含量 240g / 12 颗</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-label="点赞古法红糖小馒头"><span aria-hidden="true">♥</span> <span class="num">412</span></button>
+                <button class="icon-btn save" type="button" aria-label="收藏古法红糖小馒头" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="grain" data-key="南瓜 小馒头 杂粮">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1609501676725-7186f017a4b7?auto=format&fit=crop&w=700&q=80" alt="南瓜小馒头，金黄饱满，摆放在竹蒸笼中" width="700" height="525" loading="lazy">
+            <span class="tagpill">季节限定</span>
+          </div>
+          <div class="body">
+            <h3>南瓜金薯小馒头</h3>
+            <p>新鲜南瓜蒸熟压泥后揉进面团，不额外加糖，自带清甜。颜色来自南瓜本身，让软糯小馒头多一分明亮的秋日气息。</p>
+            <div class="meta">
+              <span>净含量 240g / 12 颗</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-label="点赞南瓜金薯小馒头"><span aria-hidden="true">♥</span> <span class="num">196</span></button>
+                <button class="icon-btn save" type="button" aria-label="收藏南瓜金薯小馒头" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="grain" data-key="紫薯 小馒头 杂粮 软糯">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?auto=format&fit=crop&w=700&q=80" alt="紫薯口味小馒头，淡紫色泽，质地柔软" width="700" height="525" loading="lazy">
+            <span class="tagpill">高纤</span>
+          </div>
+          <div class="body">
+            <h3>紫薯燕麦小馒头</h3>
+            <p>紫薯泥与燕麦片共同入面，口感略带颗粒，饱腹感更强。适合作为早餐主力，让手工小馒头的日常吃法多一种选择。</p>
+            <div class="meta">
+              <span>净含量 240g / 12 颗</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-label="点赞紫薯燕麦小馒头"><span aria-hidden="true">♥</span> <span class="num">233</span></button>
+                <button class="icon-btn save" type="button" aria-label="收藏紫薯燕麦小馒头" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sweet" data-key="奶香 小馒头 甜味 下午茶">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=700&q=80" alt="奶香小馒头摆盘精致，作为下午茶点心" width="700" height="525" loading="lazy">
+            <span class="tagpill">下午茶</span>
+          </div>
+          <div class="body">
+            <h3>鲜奶炼乳小馒头</h3>
+            <p>以鲜牛奶替代部分清水，加入少量炼乳提香。口感更绵密，冷吃也柔软，很适合当作办公室的轻点心。</p>
+            <div class="meta">
+              <span>净含量 240g / 12 颗</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-label="点赞鲜奶炼乳小馒头"><span aria-hidden="true">♥</span> <span class="num">357</span></button>
+                <button class="icon-btn save" type="button" aria-label="收藏鲜奶炼乳小馒头" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="classic" data-key="黑芝麻 原味 小馒头 经典">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=700&q=80" alt="黑芝麻小馒头，表面点缀黑芝麻颗粒" width="700" height="525" loading="lazy">
+            <span class="tagpill">经典</span>
+          </div>
+          <div class="body">
+            <h3>黑芝麻石磨小馒头</h3>
+            <p>石磨黑芝麻粉揉入面团，香气厚重而不抢味。每一颗嫰嫰的小馒头都带着细碎的芝麻颗粒，越嚼越香。</p>
+            <div class="meta">
+              <span>净含量 240g / 12 颗</span>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-label="点赞黑芝麻石磨小馒头"><span aria-hidden="true">♥</span> <span class="num">184</span></button>
+                <button class="icon-btn save" type="button" aria-label="收藏黑芝麻石磨小馒头" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的小馒头口味，试试「原味」「红糖」或「南瓜」。</p>
+    </div>
+  </section>
+
+  <!-- 工艺 -->
+  <section class="sec bg-accent" id="craft">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Craft</span>
+        <h2>一颗软糯小馒头的四段时间</h2>
+        <p>做小馒头没有捷径，只有被反复验证过的顺序。我们把工艺拆成四段，每一段都写进门店的操作手册里。</p>
+      </div>
+      <div class="trust">
+        <div class="item">
+          <strong>01</strong>
+          <span>养面 · 12 小时</span>
+          <p>老面引子提前一天续养，室温与湿度逐时记录，面团在低温中慢慢长出筋性与香气。</p>
+        </div>
+        <div class="item">
+          <strong>02</strong>
+          <span>揉制 · 30 分钟</span>
+          <p>手工揉至面光、盆光、手光，再分剂搓圆。力度均匀，是嫰嫰的小馒头表皮细腻的关键。</p>
+        </div>
+        <div class="item">
+          <strong>03</strong>
+          <span>醒发 · 按温调节</span>
+          <p>不看钟表看面团。指压回弹、体积约一倍半时上笼，早一分塌、晚一分酸，全靠师傅的经验。</p>
+        </div>
+        <div class="item">
+          <strong>04</strong>
+          <span>蒸制 · 大火足汽</span>
+          <p>冷水上笼，大火足汽十五分钟，关火焖三分钟再揭盖，避免骤冷回缩，留住软糯。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据信任 -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Why Us</span>
+        <h2>为什么大家愿意为馒头点心多等一会儿</h2>
+        <p>我们没有把馒头做得更花哨，只是把能交代清楚的地方都交代清楚。</p>
+      </div>
+      <div class="trust">
+        <div class="item">
+          <strong>0</strong>
+          <span>香精 · 色素 · 防腐剂</span>
+          <p>配料表简短可读，颜色全部来自南瓜、紫薯与黑芝麻本身。</p>
+        </div>
+        <div class="item">
+          <strong>5:00</strong>
+          <span>门店每日现蒸时段</span>
+          <p>第一笼出锅时天刚亮，蒸汽是软糯小馒头最好的新鲜证明。</p>
+        </div>
+        <div class="item">
+          <strong>24h</strong>
+          <span>当日制作当日售完</span>
+          <p>不隔夜复蒸。售完即止，把「嫰嫰的」三个字守在手艺里。</p>
+        </div>
+        <div class="item">
+          <strong>4.9</strong>
+          <span>门店口碑综合评分</span>
+          <p>来自到店顾客的真实反馈，回头客里有很多是带着孩子来的家庭。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 文章 -->
+  <section class="sec bg-soft" id="journal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Journal</span>
+        <h2>馒头手记：关于软糯的一些思考</h2>
+        <p>门店的日常观察、食客的来信，以及我们在厨房里反复试错后留下的小结论。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <span class="date">2026 · 冬</span>
+          <h3>为什么冬天的小馒头要少醒五分钟</h3>
+          <p>气温下降后，面团表面失水更快，醒发时间需要随之缩短。我们在十二月把门店的醒发标准整体下调了约五分钟，蒸出的软糯小馒头表皮更光，掰开后的气孔也更均匀。</p>
+          <span class="more">阅读手记 →</span>
+        </article>
+        <article class="news">
+          <span class="date">2026 · 秋</span>
+          <h3>南瓜入面：颜色与甜度的一次平衡</h3>
+          <p>今年秋天的南瓜含水量偏高，直接压泥会让面团过软。我们改为先蒸后晾、再分次拌入，既保留了自然的金黄，也让手工小馒头的口感回到熟悉的柔韧。</p>
+          <span class="more">阅读手记 →</span>
+        </article>
+        <article class="news">
+          <span class="date">2026 · 秋</span>
+          <h3>一封来自老顾客的信：馒头点心的下午</h3>
+          <p>有位住在门店附近的长辈来信说，她每周三下午都会买一袋红糖小馒头，配一壶普洱，看完整份报纸。她说这就是她理解的「嫩」——不急，慢慢嚼，日子也就软了下来。</p>
+          <span class="more">阅读手记 →</span>
+        </article>
+        <article class="news">
+          <span class="date">2026 · 夏</span>
+          <h3>冷藏之后再蒸，怎样找回柔软</h3>
+          <p>不少顾客会一次多买几袋。我们的建议是：密封冷藏不超过两天，复蒸时表面轻洒清水，中火八分钟，关火再焖两分钟。这样嫰嫰的小馒头能恢复接近刚出笼的软糯。</p>
+          <span class="more">阅读手记 →</span>
+        </article>
+        <article class="news">
+          <span class="date">2026 · 春</span>
+          <h3>老面引子的第九年：一罐面种的自述</h3>
+          <p>那罐从巷口小厨房一路带到中央厨房的引子，如今由专人每天续养。它决定了面团的基础风味，也提醒我们：软糯小馒头的好吃，从来不是靠添加，而是靠时间。</p>
+          <span class="more">阅读手记 →</span>
+        </article>
+        <article class="news">
+          <span class="date">2026 · 春</span>
+          <h3>门店新规：每笼馒头都要过一遍手感</h3>
+          <p>我们在所有直营门店增加了一道「手感复核」。出笼后轻按回弹、观察表皮，不合格的整笼不进售卖区。标准很朴素，但对馒头点心来说，手感就是最诚实的品质线。</p>
+          <span class="more">阅读手记 →</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>关于嫰嫰的小馒头，你可能想问</h2>
+        <p>点击问题即可展开。如果这里没有你想问的，欢迎到门店和师傅聊聊。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>「嫰嫰的小馒头」和普通馒头有什么不同？</summary>
+          <p>我们用老面引子自然发酵，手工揉制，不使用速发粉。成品体积偏小、口感更软糯，麦香也更干净。适合直接吃，也适合搭配小菜、牛奶或清茶，当作馒头点心与正餐主食都合适。</p>
+        </details>
+        <details>
+          <summary>软糯小馒头买回家后怎么保存最好？</summary>
+          <p>建议密封冷藏，两天内食用完毕；如一次吃不完，可以冷冻保存约两周。复蒸时在表面轻洒清水，中火八分钟、焖两分钟，软糯小馒头即可恢复接近刚出笼的口感。</p>
+        </details>
+        <details>
+          <summary>小馒头里有没有添加糖或防腐剂？</summary>
+          <p>经典原味与黑芝麻款不额外添加糖；红糖、南瓜、紫薯款的甜味主要来自原料本身。全系列不添加香精、色素与防腐剂，因此保质期较短，请以包装上的日期为准。</p>
+        </details>
+        <details>
+          <summary>小朋友和长辈适合吃吗？</summary>
+          <p>小馒头质地柔软、配料简单，是很多家庭早餐与加餐的选择。给较小的孩子食用时，建议掰成小块并有大人在旁陪伴；长辈若偏好更软的口感，可适当延长复蒸时间。</p>
+        </details>
+        <details>
+          <summary>门店每天什么时候能买到刚出笼的？</summary>
+          <p>直营门店通常在清晨五点左右蒸出第一笼，此后按客流分时段补蒸。周末与节假日客流较大，建议上午前往；也欢迎通过订阅入口获取新品与到货提醒。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 CTA -->
+  <section class="sec" id="subscribe">
+    <div class="wrap">
+      <div class="cta-band">
+        <div class="cta-inner">
+          <div>
+            <h2>想第一时间尝到新蒸的软糯小馒头？</h2>
+            <p>留下你的联系方式，我们会推送当季口味、门店现蒸时段与限定馒头点心的到货提醒。不频繁打扰，只在值得的时候出现。</p>
+          </div>
+          <div>
+            <form class="sub-form" id="subForm" novalidate>
+              <input type="email" id="subEmail" placeholder="请输入邮箱地址" aria-label="订阅邮箱" required>
+              <button type="submit">订阅提醒</button>
+            </form>
+            <p class="sub-msg" id="subMsg" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="dot" aria-hidden="true"></span>嫰嫰的小馒头</div>
+        <p>专注软糯手工小馒头与馒头点心的中式面点品牌。老面自然发酵，当日现蒸，让每一餐都有温度。</p>
+        <p style="margin-top:.6rem">品牌热线：400-812-2016<br>门店时间：05:00 - 20:00</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#products">小馒头系列</a></li>
+          <li><a href="#craft">制作工艺</a></li>
+          <li><a href="#journal">馒头手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>产品与风味</h3>
+        <ul>
+          <li><a href="#products">经典原味小馒头</a></li>
+          <li><a href="#products">古法红糖小馒头</a></li>
+          <li><a href="#products">南瓜金薯小馒头</a></li>
+          <li><a href="#products">紫薯燕麦小馒头</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#subscribe">新品订阅</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="#journal">馒头手记</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2016–2026 嫰嫰的小馒头 · 软糯小馒头与馒头点心品牌</span>
+      <span>手工小馒头 · 当日现蒸 · 自然发酵</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 产品筛选 + 搜索 ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#bunCards .card'));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.fbtn'));
+  var searchInput = document.getElementById('bunSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || card.dataset.cat === currentFilter;
+      var key = (card.dataset.key || '') + ' ' + card.textContent.toLowerCase();
+      var qOk = !q || key.toLowerCase().indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      currentFilter = btn.dataset.filter;
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('bunSearchBtn').addEventListener('click', function(){
+    applyFilter();
+    toast('已按「' + (searchInput.value.trim() || '全部') + '」筛选小馒头');
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.dataset.liked === '1';
+      if(liked){
+        numEl.textContent = String(n - 1);
+        btn.dataset.liked = '0';
+        btn.classList.remove('active');
+        toast('已取消点赞');
+      }else{
+        numEl.textContent = String(n + 1);
+        btn.dataset.liked = '1';
+        btn.classList.add('active');
+        toast('谢谢你的喜欢，软糯小馒头收到啦');
+      }
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.icon-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('active');
+        btn.innerHTML = '<span aria-hidden="true">☆</span> 收藏';
+        toast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('active');
+        btn.innerHTML = '<span aria-hidden="true">★</span> 已收藏';
+        toast('已收藏这款小馒头');
+      }
+    });
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  var emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if(!emailRe.test(v)){
+      subMsg.textContent = '请填写有效的邮箱地址，再试一次。';
+      subMsg.style.color = '#ffe2cf';
+      return;
+    }
+    subMsg.textContent = '订阅成功，新品与现蒸时段提醒将发送至 ' + v + '。';
+    subMsg.style.color = '#ffffff';
+    subEmail.value = '';
+    toast('订阅成功，感谢关注嫰嫰的小馒头');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 初始筛选 ---------- */
+  applyFilter();
+})();
+</script>
+</body>
+  </html>
